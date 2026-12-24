@@ -1,1 +1,64 @@
-{\n    "id":  "b1d79a01d",\n    "title":  "刀问长生",\n    "updatedAt":  "2026-12-24T23:49:49+08:00",\n    "sig":  "687d92f8d7b4",\n    "chapters":  [\n                     {\n                         "n":  1,\n                         "title":  "沉刀入镖局",\n                         "file":  "books/b1d79a01d/chapters/001.md",\n                         "hash":  "89ffc9bfe715",\n                         "chars":  3790\n                     },\n                     {\n                         "n":  2,\n                         "title":  "药材车上的人",\n                         "file":  "books/b1d79a01d/chapters/002.md",\n                         "hash":  "d884e3a94611",\n                         "chars":  4019\n                     },\n                     {\n                         "n":  3,\n                         "title":  "第一次反杀",\n                         "file":  "books/b1d79a01d/chapters/003.md",\n                         "hash":  "efce306adbc4",\n                         "chars":  3996\n                     }\n                 ]\n}\n
+{
+    "id":  "b1d79a01d",
+    "title":  "刀问长生",
+    "updatedAt":  "2026-12-25T07:46:52+08:00",
+    "sig":  "366e24aef6d4",
+    "chapters":  [
+                     {
+                         "n":  1,
+                         "title":  "沉刀入镖局",
+                         "file":  "books/b1d79a01d/chapters/001.md",
+                         "hash":  "89ffc9bfe715",
+                         "chars":  3790
+                     },
+                     {
+                         "n":  2,
+                         "title":  "药材车上的人",
+                         "file":  "books/b1d79a01d/chapters/002.md",
+                         "hash":  "d884e3a94611",
+                         "chars":  4019
+                     },
+                     {
+                         "n":  3,
+                         "title":  "第一次反杀",
+                         "file":  "books/b1d79a01d/chapters/003.md",
+                         "hash":  "efce306adbc4",
+                         "chars":  3996
+                     },
+                     {
+                         "n":  4,
+                         "title":  "镖银与账本",
+                         "file":  "books/b1d79a01d/chapters/004.md",
+                         "hash":  "eeccf51dc3db",
+                         "chars":  3884
+                     },
+                     {
+                         "n":  5,
+                         "title":  "小镖师宋小满",
+                         "file":  "books/b1d79a01d/chapters/005.md",
+                         "hash":  "bf419159217a",
+                         "chars":  3879
+                     },
+                     {
+                         "n":  6,
+                         "title":  "沉铁刀的脾气",
+                         "file":  "books/b1d79a01d/chapters/006.md",
+                         "hash":  "c9f8f63734ce",
+                         "chars":  4194
+                     },
+                     {
+                         "n":  7,
+                         "title":  "济生堂的药",
+                         "file":  "books/b1d79a01d/chapters/007.md",
+                         "hash":  "8cdf0406ab46",
+                         "chars":  4167
+                     },
+                     {
+                         "n":  8,
+                         "title":  "黑风镖局的挑衅",
+                         "file":  "books/b1d79a01d/chapters/008.md",
+                         "hash":  "ee0de261651e",
+                         "chars":  3953
+                     }
+                 ]
+}
