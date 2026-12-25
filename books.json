@@ -1,6 +1,6 @@
 {
     "version":  1,
-    "generated":  "2026-12-25T12:23:26+08:00",
+    "generated":  "2026-12-26T02:35:56+08:00",
     "books":  [
                   {
                       "id":  "bd5efa7c3",
@@ -19,8 +19,8 @@
                       "count":  8,
                       "latest":  8,
                       "latestTitle":  "黑风镖局的挑衅",
-                      "updatedAt":  "2026-12-25T12:23:26+08:00",
-                      "sig":  "fa6dee137245"
+                      "updatedAt":  "2026-12-26T02:35:56+08:00",
+                      "sig":  "04edd0ca0f59"
                   }
               ]
 }
